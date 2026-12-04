@@ -36,6 +36,45 @@
   </section> -->
   <section class="sec03">
     <!-- ここから１サイト紹介始まり -->
+    <div class="work_link_wrapper" data-category="website">
+      <div class="link_flex">
+        <div class="work_wrapper">
+          <img loading="lazy" class="work_image" src="<?php echo get_template_directory_uri(); ?>/assets/images/sle_tracker.webp" alt="制作内容のイメージ画像">
+          <div class="work_box">
+            <h5 class="work_title">
+              <span>
+                SLE体調ハビットトラッカー
+              </span>
+            </h5>
+            <div class="category">WEBアプリ</div>
+            <p class="activity">個人活動</p>
+            <!-- <p class="code">
+              Webデザイン / HTML / CSS / JavaScript
+            </p> -->
+            <p class="production_date">制作日 2026年11月</p>
+          </div>
+        </div>
+        <div class="button_wrapper">
+          <a class="work_button detail_button" href="<?php echo get_template_directory_uri(); ?>/detail-makiko-memo/">
+            <div class="button_flex">
+              <span>detail</span>
+              <span><img loading="lazy" src="<?php echo get_template_directory_uri(); ?>/assets/images/icon01.webp" alt="リンクのアイコン"></span>
+            </div>
+            <div class="border"></div>
+          </a>
+          <a class="work_button site_button" target="_blank" href="https://diary.our-sle.info/">
+            <div class="button_flex">
+              <span>TO SITE</span>
+              <span><img loading="lazy" src="<?php echo get_template_directory_uri(); ?>/assets/images/icon02.webp" alt="リンクのアイコン"></span>
+            </div>
+            <div class="border"></div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- ここまで１サイト紹介終わり -->
+
+    <!-- ここから１サイト紹介始まり -->
     <div class="work_link_wrapper" data-category="wordpress">
       <div class="link_flex">
         <div class="work_wrapper">
@@ -74,44 +113,6 @@
     </div>
     <!-- ここまで１サイト紹介終わり -->
 
-    <!-- ここから１サイト紹介始まり -->
-    <div class="work_link_wrapper" data-category="website">
-      <div class="link_flex">
-        <div class="work_wrapper">
-          <img loading="lazy" class="work_image" src="<?php echo get_template_directory_uri(); ?>/assets/images/makiko-memo.webp" alt="制作内容のイメージ画像">
-          <div class="work_box">
-            <h5 class="work_title">
-              <span>
-                マキコのメモ
-              </span>
-            </h5>
-            <div class="category">WEBアプリ</div>
-            <p class="activity">個人活動</p>
-            <!-- <p class="code">
-              Webデザイン / HTML / CSS / JavaScript
-            </p> -->
-            <p class="production_date">制作日 2026年8月</p>
-          </div>
-        </div>
-        <div class="button_wrapper">
-          <a class="work_button detail_button" href="<?php echo get_template_directory_uri(); ?>/detail-makiko-memo/">
-            <div class="button_flex">
-              <span>detail</span>
-              <span><img loading="lazy" src="<?php echo get_template_directory_uri(); ?>/assets/images/icon01.webp" alt="リンクのアイコン"></span>
-            </div>
-            <div class="border"></div>
-          </a>
-          <a class="work_button site_button" target="_blank" href="https://cf817051.cloudfree.jp/">
-            <div class="button_flex">
-              <span>TO SITE</span>
-              <span><img loading="lazy" src="<?php echo get_template_directory_uri(); ?>/assets/images/icon02.webp" alt="リンクのアイコン"></span>
-            </div>
-            <div class="border"></div>
-          </a>
-        </div>
-      </div>
-    </div>
-    <!-- ここまで１サイト紹介終わり -->
     <!-- ここから１サイト紹介始まり -->
     <div class="work_link_wrapper" data-category="wordpress">
       <div class="link_flex">

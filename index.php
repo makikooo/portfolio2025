@@ -147,6 +147,28 @@
         </div>
       </article>
 
+      <!-- SLE体調ハビットトラッカーのカード -->
+      <article class="work_card">
+        <img class="thumnail" src="<?php echo get_template_directory_uri(); ?>/assets/images/sle_tracker.webp" alt="みにっちゃのサムネイル">
+        <div class="skill_wrapper">
+          <h4 class="category">フルスクラッチ</h4>
+          <h5 class="website_name">SLE体調ハビットトラッカー</h5>
+          <p class="skills">Webデザイン / HTML / CSS / JavaScript / PHP </p>
+        </div>
+        <div class="botton_wrapper">
+          <hr class="word_border">
+          <a href="https://diary.our-sle.info/" target="_blank" class="go_to_site">
+            <p class="botton_text">アプリを見る</p>
+            <img class="angle arrow" src="<?php echo get_template_directory_uri(); ?>/assets/images/arrow.svg">
+          </a>
+          <hr class="word_border">
+          <a href="/detail-sle-tracker/" class="go_to_site">
+            <p class="botton_text">サイト紹介を見る</p>
+            <img class="arrow" src="<?php echo get_template_directory_uri(); ?>/assets/images/arrow.svg">
+          </a>
+        </div>
+      </article>
+
       <!-- みにっちゃのカード -->
       <article class="work_card">
         <img class="thumnail" src="<?php echo get_template_directory_uri(); ?>/assets/images/miniccha.webp" alt="みにっちゃのサムネイル">
@@ -218,18 +240,18 @@
           </tr>
           <tr>
             <th>
-              <a href="https://bleeding-tracker.vercel.app/">からだの記録アプリ</a>
+              <a href="https://diary.our-sle.info/">SLE体調ハビットトラッカー</a>
             </th>
             <td>
-              <a href="https://bleeding-tracker.vercel.app/">https://bleeding-tracker.vercel.app/</a>
+              <a href="https://diary.our-sle.info/">https://diary.our-sle.info/</a>
             </td>
           </tr>
           <tr>
             <th>
-              <a href="https://cf817051.cloudfree.jp/">マキコのメモ</a>
+              <a href="https://kamiwaza-hair.net/">カミワザ</a>
             </th>
             <td>
-              <a href="https://cf817051.cloudfree.jp/">https://cf817051.cloudfree.jp/</a>
+              <a href="https://kamiwaza-hair.net/">https://kamiwaza-hair.net/</a>
             </td>
           </tr>
           <tr>
